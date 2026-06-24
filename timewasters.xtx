@@ -1,0 +1,11 @@
+# PiHole timewasters
+# last edited 20260624
+
+#Regex deny
+
+(\.|^)9gag\.com$
+(\.|^)cheeseburger\.com$
+(\.|^)x\.com$
+(\.|^)facebook\.com$
+(\.|^)instagram\.com$
+(\.|^)tiktok\.com$
